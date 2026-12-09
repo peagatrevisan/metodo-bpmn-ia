@@ -1,0 +1,50 @@
+---
+title: "Método BPMN + IA: fluxo com gateways"
+---
+flowchart TB
+  S(["Desafio entregue"]) --> G14["G14: checar entrega exigida<br/>(pitch, repositório, vídeo)"]
+  G14 --> M["Meta-prompt:<br/>leitura do desafio, insights, Ishikawa"]
+  M --> G1{"G1: vieram dados?"}
+  G1 -->|Sim| G2{"G2: dado pessoal?"}
+  G2 -->|Sim| AN["Remover ou pseudonimizar<br/>antes da IA"]
+  G2 -->|Não| G3{"G3: grandes ou<br/>várias planilhas?"}
+  AN --> G3
+  G3 -->|Sim| AM["Esquema + amostra + código;<br/>mapa das chaves entre planilhas"]
+  G3 -->|Não| P0A["Prompt 0A: diagnóstico"]
+  AM --> P0A
+  G1 -->|Não| P0B["Prompt 0B: dados sintéticos"]
+  P0A --> G4{"G4: enunciado bate<br/>com os dados?"}
+  G4 -->|Não| D4["Decidir qual número vale<br/>e registrar"]
+  G4 -->|Sim| P1
+  D4 --> P1
+  P0B --> P1["Prompt 1: entender<br/>(capacidade, causa raiz, frase-problema)"]
+  P1 --> G5{"G5: números fecham?"}
+  G5 -->|Não| D5["Adotar premissa explícita<br/>e registrar"]
+  G5 -->|Sim| G6
+  D5 --> G6{"G6: é um processo?"}
+  G6 -->|Sim| P2["Prompt 2: AS-IS + gargalos"]
+  G6 -->|Não| P2B["Jornada do usuário /<br/>árvore do problema"]
+  P2 --> G7{"G7: solução imposta?"}
+  P2B --> G7
+  G7 -->|Sim| P3B["Escopo, qualidade e riscos<br/>da solução pedida"]
+  G7 -->|Não| P3["Prompt 3: minhas ideias + IA<br/>matriz impacto × esforço"]
+  P3 --> ESC["Escolher a opção<br/>pelo critério"]
+  P3B --> TB
+  ESC --> TB["TO-BE: REGRA, IA ou PESSOA<br/>(G8: erro caro → pessoa)<br/>(G9: canal equivalente)"]
+  TB --> P4["Prompt 4: IA da solução + testes"]
+  P4 --> G11{"G11: zero erro crítico?"}
+  G11 -->|Não| AJ["Ajustar critérios/exemplos;<br/>na dúvida, pessoa"]
+  AJ --> P4
+  G11 -->|Sim| P5["Prompt 5: antes × depois,<br/>painel e pitch"]
+  P5 --> G13{"G13: atingiu a meta?"}
+  G13 -->|Sim| F(["Pitch"])
+  G13 -->|Não| NX["Mostrar quanto falta<br/>+ próximo passo"]
+  NX --> F
+  T{{"G12: falta menos de 1h?<br/>Congelar escopo"}}
+  G10{{"G10: sem mmdc/Python?<br/>HTML no navegador"}}
+  classDef gw fill:#FFF3D6,stroke:#B7791F,color:#000;
+  classDef decisao fill:#E3F1E3,stroke:#2E7D32,stroke-width:2px,color:#000;
+  classDef prompt fill:#E3ECFA,stroke:#1F4E9A,color:#000;
+  class G1,G2,G3,G4,G5,G6,G7,G11,G13 gw;
+  class D4,D5,ESC decisao;
+  class M,P0A,P0B,P1,P2,P3,P4,P5 prompt;

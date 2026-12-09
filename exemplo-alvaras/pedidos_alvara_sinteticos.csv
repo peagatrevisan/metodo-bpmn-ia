@@ -1,0 +1,451 @@
+id_pedido,data_entrada,canal,tipo_obra,area_m2,docs_enviados_de_14,docs_faltantes,devolucoes,parecer_ambiental,dias_ate_decisao,contatos_status
+ALV-2026-0001,2026-10-21,Balcão,Reforma,129,14,,0,Sim,62,3
+ALV-2026-0002,2026-10-19,Digital,Residencial multifamiliar,499,11,Certidão negativa; Requerimento; IPTU quitado,1,Sim,65,2
+ALV-2026-0003,2026-10-19,Digital,Comercial,199,14,,0,Não,45,2
+ALV-2026-0004,2026-10-07,Digital,Ampliação,589,13,Cortes e fachadas,1,Não,42,1
+ALV-2026-0005,2026-10-04,Digital,Comercial,121,11,Certidão negativa; Cortes e fachadas; Comprovante de taxa,2,Sim,86,4
+ALV-2026-0006,2026-10-28,Digital,Residencial unifamiliar,663,11,Comprovante de taxa; Cortes e fachadas; Matrícula do imóvel,1,Não,52,3
+ALV-2026-0007,2026-10-21,Balcão,Reforma,264,14,,0,Sim,47,3
+ALV-2026-0008,2026-10-22,Digital,Ampliação,314,14,,0,Sim,65,1
+ALV-2026-0009,2026-10-03,Digital,Ampliação,698,14,,0,Não,39,3
+ALV-2026-0010,2026-10-15,Balcão,Residencial multifamiliar,561,11,Planta de situação; Laudo de sondagem; Certidão negativa,2,Não,55,2
+ALV-2026-0011,2026-10-16,Balcão,Ampliação,581,11,Matrícula do imóvel; Procuração; Licença ambiental prévia,1,Não,56,2
+ALV-2026-0012,2026-10-09,Digital,Reforma,808,14,,0,Sim,58,1
+ALV-2026-0013,2026-10-09,Digital,Reforma,820,13,Memorial descritivo,1,Sim,67,1
+ALV-2026-0014,2026-10-06,Digital,Reforma,40,11,IPTU quitado; Certidão negativa; Planta baixa,2,Sim,79,2
+ALV-2026-0015,2026-10-20,Digital,Ampliação,875,12,Planta baixa; Requerimento,3,Sim,85,3
+ALV-2026-0016,2026-10-03,Digital,Residencial multifamiliar,311,14,,0,Sim,52,0
+ALV-2026-0017,2026-10-17,Digital,Residencial multifamiliar,770,14,,0,Sim,51,2
+ALV-2026-0018,2026-10-10,Digital,Residencial multifamiliar,270,14,,0,Não,47,1
+ALV-2026-0019,2026-10-03,Digital,Residencial unifamiliar,274,14,,0,Sim,60,3
+ALV-2026-0020,2026-10-03,Digital,Residencial multifamiliar,592,14,,0,Sim,61,4
+ALV-2026-0021,2026-10-05,Digital,Ampliação,234,14,,0,Não,42,3
+ALV-2026-0022,2026-10-04,Balcão,Residencial unifamiliar,102,14,,0,Não,33,2
+ALV-2026-0023,2026-10-13,Digital,Residencial multifamiliar,472,14,,0,Sim,63,3
+ALV-2026-0024,2026-10-06,Digital,Residencial unifamiliar,135,12,Procuração; IPTU quitado,3,Sim,83,2
+ALV-2026-0025,2026-10-30,Digital,Ampliação,311,12,Planta baixa; ART/RRT,1,Não,51,2
+ALV-2026-0026,2026-10-30,Digital,Reforma,717,14,,0,Não,61,2
+ALV-2026-0027,2026-10-23,Digital,Residencial unifamiliar,638,13,Certidão negativa,1,Não,56,2
+ALV-2026-0028,2026-10-16,Digital,Residencial multifamiliar,110,14,,0,Sim,62,2
+ALV-2026-0029,2026-10-20,Balcão,Reforma,648,14,,0,Não,49,2
+ALV-2026-0030,2026-10-02,Digital,Residencial multifamiliar,725,14,,0,Não,28,1
+ALV-2026-0031,2026-10-23,Digital,Reforma,616,11,Planta de situação; Memorial descritivo; Cortes e fachadas,1,Não,52,2
+ALV-2026-0032,2026-10-04,Balcão,Comercial,666,12,RG/CPF; Planta baixa,1,Não,57,3
+ALV-2026-0033,2026-10-26,Digital,Residencial unifamiliar,800,12,Licença ambiental prévia; RG/CPF,2,Não,62,3
+ALV-2026-0034,2026-10-18,Balcão,Residencial unifamiliar,134,12,Planta baixa; Licença ambiental prévia,1,Não,50,3
+ALV-2026-0035,2026-10-21,Digital,Ampliação,614,13,Licença ambiental prévia,1,Não,54,3
+ALV-2026-0036,2026-10-01,Balcão,Comercial,636,14,,0,Não,43,2
+ALV-2026-0037,2026-10-18,Balcão,Reforma,456,13,Cortes e fachadas,1,Sim,69,3
+ALV-2026-0038,2026-10-20,Digital,Residencial multifamiliar,462,14,,0,Sim,66,4
+ALV-2026-0039,2026-10-01,Balcão,Residencial multifamiliar,313,14,,0,Não,34,2
+ALV-2026-0040,2026-10-06,Digital,Residencial multifamiliar,268,12,Planta baixa; Comprovante de taxa,3,Não,64,3
+ALV-2026-0041,2026-10-01,Digital,Comercial,696,14,,0,Não,51,3
+ALV-2026-0042,2026-10-17,Digital,Comercial,222,14,,0,Não,45,2
+ALV-2026-0043,2026-10-19,Digital,Residencial unifamiliar,434,12,Cortes e fachadas; Laudo de sondagem,1,Não,35,2
+ALV-2026-0044,2026-10-29,Digital,Residencial multifamiliar,412,13,IPTU quitado,2,Não,51,2
+ALV-2026-0045,2026-10-14,Balcão,Comercial,559,14,,0,Não,37,3
+ALV-2026-0046,2026-10-10,Digital,Residencial multifamiliar,670,11,Matrícula do imóvel; Planta baixa; ART/RRT,2,Não,53,3
+ALV-2026-0047,2026-10-19,Digital,Reforma,661,14,,0,Sim,59,3
+ALV-2026-0048,2026-10-21,Digital,Residencial multifamiliar,714,14,,0,Não,31,1
+ALV-2026-0049,2026-10-03,Digital,Residencial multifamiliar,728,14,,0,Não,54,3
+ALV-2026-0050,2026-10-10,Digital,Reforma,239,13,Memorial descritivo,1,Não,52,1
+ALV-2026-0051,2026-10-23,Digital,Residencial unifamiliar,837,14,,0,Sim,60,2
+ALV-2026-0052,2026-10-14,Digital,Residencial unifamiliar,507,14,,0,Não,35,2
+ALV-2026-0053,2026-10-05,Digital,Ampliação,667,14,,0,Não,30,0
+ALV-2026-0054,2026-10-27,Digital,Ampliação,500,14,,0,Não,30,1
+ALV-2026-0055,2026-10-09,Digital,Residencial multifamiliar,321,14,,0,Não,43,1
+ALV-2026-0056,2026-10-15,Balcão,Residencial multifamiliar,105,12,IPTU quitado; RG/CPF,1,Sim,70,4
+ALV-2026-0057,2026-10-14,Digital,Reforma,752,14,,0,Não,44,2
+ALV-2026-0058,2026-10-01,Digital,Ampliação,895,14,,0,Não,48,2
+ALV-2026-0059,2026-10-14,Digital,Comercial,486,14,,0,Não,48,1
+ALV-2026-0060,2026-10-16,Balcão,Reforma,67,12,Laudo de sondagem; Matrícula do imóvel,2,Não,75,2
+ALV-2026-0061,2026-10-30,Digital,Ampliação,226,14,,0,Sim,58,2
+ALV-2026-0062,2026-10-02,Digital,Residencial unifamiliar,521,12,Procuração; ART/RRT,1,Não,57,2
+ALV-2026-0063,2026-10-01,Digital,Residencial unifamiliar,293,13,Licença ambiental prévia,3,Sim,89,3
+ALV-2026-0064,2026-10-07,Digital,Residencial multifamiliar,516,14,,0,Sim,57,2
+ALV-2026-0065,2026-10-23,Digital,Comercial,629,11,Laudo de sondagem; RG/CPF; Matrícula do imóvel,2,Não,61,2
+ALV-2026-0066,2026-10-22,Digital,Comercial,740,13,RG/CPF,3,Não,71,2
+ALV-2026-0067,2026-10-20,Digital,Comercial,110,14,,0,Não,49,2
+ALV-2026-0068,2026-10-17,Digital,Residencial multifamiliar,485,12,RG/CPF; ART/RRT,1,Não,44,1
+ALV-2026-0069,2026-10-06,Digital,Ampliação,516,14,,0,Não,45,1
+ALV-2026-0070,2026-10-14,Digital,Comercial,501,14,,0,Não,42,3
+ALV-2026-0071,2026-10-08,Digital,Comercial,226,14,,0,Não,38,2
+ALV-2026-0072,2026-10-16,Digital,Comercial,609,14,,0,Não,49,1
+ALV-2026-0073,2026-10-01,Digital,Ampliação,498,12,Memorial descritivo; IPTU quitado,1,Não,48,1
+ALV-2026-0074,2026-10-26,Balcão,Comercial,475,13,Planta de situação,1,Não,46,3
+ALV-2026-0075,2026-10-24,Digital,Reforma,820,12,Planta de situação; Planta baixa,1,Sim,70,3
+ALV-2026-0076,2026-10-23,Balcão,Comercial,272,11,Certidão negativa; Procuração; IPTU quitado,1,Não,62,2
+ALV-2026-0077,2026-10-12,Balcão,Ampliação,145,12,Requerimento; Comprovante de taxa,1,Não,50,2
+ALV-2026-0078,2026-10-28,Balcão,Residencial unifamiliar,450,12,Matrícula do imóvel; Requerimento,1,Não,53,2
+ALV-2026-0079,2026-10-16,Balcão,Comercial,127,14,,0,Sim,65,3
+ALV-2026-0080,2026-10-08,Balcão,Reforma,429,14,,0,Não,43,1
+ALV-2026-0081,2026-10-15,Digital,Residencial multifamiliar,680,12,Planta de situação; Certidão negativa,2,Não,52,1
+ALV-2026-0082,2026-10-07,Digital,Residencial unifamiliar,277,11,RG/CPF; Matrícula do imóvel; Requerimento,1,Não,48,1
+ALV-2026-0083,2026-10-10,Digital,Reforma,717,14,,0,Não,37,0
+ALV-2026-0084,2026-10-26,Digital,Residencial multifamiliar,113,14,,0,Não,34,0
+ALV-2026-0085,2026-10-02,Balcão,Comercial,552,11,Planta de situação; Memorial descritivo; RG/CPF,2,Não,58,3
+ALV-2026-0086,2026-10-18,Digital,Reforma,641,12,Laudo de sondagem; Cortes e fachadas,1,Não,55,2
+ALV-2026-0087,2026-10-31,Balcão,Residencial multifamiliar,521,14,,0,Não,33,1
+ALV-2026-0088,2026-10-17,Digital,Ampliação,133,14,,0,Sim,53,1
+ALV-2026-0089,2026-10-16,Digital,Ampliação,873,13,Cortes e fachadas,2,Não,51,2
+ALV-2026-0090,2026-10-25,Digital,Ampliação,566,14,,0,Não,35,3
+ALV-2026-0091,2026-10-27,Digital,Comercial,677,14,,0,Não,39,2
+ALV-2026-0092,2026-10-25,Digital,Comercial,488,14,,0,Sim,60,3
+ALV-2026-0093,2026-10-29,Digital,Residencial unifamiliar,270,11,Procuração; Planta baixa; Laudo de sondagem,3,Sim,80,3
+ALV-2026-0094,2026-10-27,Digital,Comercial,561,14,,0,Sim,63,2
+ALV-2026-0095,2026-10-23,Digital,Ampliação,235,14,,0,Não,42,3
+ALV-2026-0096,2026-10-30,Digital,Ampliação,388,14,,0,Sim,69,3
+ALV-2026-0097,2026-10-30,Digital,Reforma,535,11,Planta de situação; Certidão negativa; Procuração,1,Não,48,2
+ALV-2026-0098,2026-10-12,Digital,Residencial multifamiliar,625,14,,0,Não,53,1
+ALV-2026-0099,2026-10-13,Digital,Ampliação,435,14,,0,Sim,60,1
+ALV-2026-0100,2026-10-22,Digital,Reforma,379,14,,0,Sim,63,2
+ALV-2026-0101,2026-10-28,Balcão,Residencial multifamiliar,459,14,,0,Sim,61,2
+ALV-2026-0102,2026-10-28,Digital,Reforma,429,12,Cortes e fachadas; Certidão negativa,1,Não,44,0
+ALV-2026-0103,2026-10-31,Digital,Residencial unifamiliar,280,14,,0,Não,43,1
+ALV-2026-0104,2026-10-21,Digital,Residencial unifamiliar,494,13,ART/RRT,1,Não,52,1
+ALV-2026-0105,2026-10-06,Digital,Comercial,481,14,,0,Sim,61,2
+ALV-2026-0106,2026-10-05,Digital,Reforma,431,14,,0,Não,44,2
+ALV-2026-0107,2026-10-20,Digital,Ampliação,301,14,,0,Não,43,3
+ALV-2026-0108,2026-10-22,Balcão,Ampliação,393,14,,0,Não,40,1
+ALV-2026-0109,2026-10-19,Digital,Ampliação,534,14,,0,Não,37,2
+ALV-2026-0110,2026-10-04,Digital,Ampliação,321,14,,0,Não,47,2
+ALV-2026-0111,2026-10-01,Digital,Ampliação,892,14,,0,Não,50,2
+ALV-2026-0112,2026-10-29,Digital,Residencial multifamiliar,675,14,,0,Sim,61,2
+ALV-2026-0113,2026-10-09,Digital,Residencial unifamiliar,356,14,,0,Não,46,1
+ALV-2026-0114,2026-10-26,Digital,Ampliação,219,14,,0,Não,46,2
+ALV-2026-0115,2026-10-07,Balcão,Residencial multifamiliar,303,14,,0,Não,29,1
+ALV-2026-0116,2026-10-30,Digital,Residencial unifamiliar,519,14,,0,Não,42,1
+ALV-2026-0117,2026-10-31,Balcão,Ampliação,863,14,,0,Sim,56,1
+ALV-2026-0118,2026-10-18,Digital,Comercial,638,14,,0,Sim,54,2
+ALV-2026-0119,2026-10-13,Digital,Reforma,375,14,,0,Sim,60,2
+ALV-2026-0120,2026-10-30,Digital,Ampliação,159,14,,0,Não,33,2
+ALV-2026-0121,2026-10-05,Balcão,Comercial,726,13,RG/CPF,3,Sim,81,3
+ALV-2026-0122,2026-10-31,Digital,Ampliação,710,14,,0,Não,42,1
+ALV-2026-0123,2026-10-04,Digital,Residencial multifamiliar,494,14,,0,Não,40,3
+ALV-2026-0124,2026-10-15,Digital,Comercial,102,14,,0,Sim,57,1
+ALV-2026-0125,2026-10-13,Digital,Residencial multifamiliar,697,14,,0,Não,43,1
+ALV-2026-0126,2026-10-21,Digital,Reforma,252,13,Matrícula do imóvel,2,Não,63,4
+ALV-2026-0127,2026-10-19,Digital,Residencial unifamiliar,323,14,,0,Não,50,3
+ALV-2026-0128,2026-10-28,Digital,Residencial unifamiliar,174,14,,0,Não,43,1
+ALV-2026-0129,2026-10-01,Digital,Residencial multifamiliar,799,14,,0,Não,47,2
+ALV-2026-0130,2026-10-14,Digital,Residencial unifamiliar,502,14,,0,Não,43,1
+ALV-2026-0131,2026-10-17,Digital,Comercial,509,14,,0,Não,49,1
+ALV-2026-0132,2026-10-21,Digital,Residencial unifamiliar,369,12,ART/RRT; Licença ambiental prévia,1,Sim,67,2
+ALV-2026-0133,2026-10-20,Balcão,Reforma,659,11,IPTU quitado; Laudo de sondagem; Cortes e fachadas,2,Não,56,2
+ALV-2026-0134,2026-10-14,Balcão,Residencial multifamiliar,480,14,,0,Não,36,0
+ALV-2026-0135,2026-10-15,Digital,Comercial,477,14,,0,Não,34,2
+ALV-2026-0136,2026-10-11,Digital,Comercial,871,12,RG/CPF; Comprovante de taxa,1,Não,53,2
+ALV-2026-0137,2026-10-05,Digital,Comercial,721,14,,0,Não,41,2
+ALV-2026-0138,2026-10-31,Digital,Comercial,146,14,,0,Não,50,2
+ALV-2026-0139,2026-10-19,Digital,Reforma,271,13,Cortes e fachadas,1,Não,44,3
+ALV-2026-0140,2026-10-26,Digital,Reforma,66,14,,0,Não,36,1
+ALV-2026-0141,2026-10-20,Digital,Comercial,387,14,,0,Não,46,3
+ALV-2026-0142,2026-10-12,Balcão,Residencial unifamiliar,133,14,,0,Não,39,2
+ALV-2026-0143,2026-10-24,Digital,Reforma,126,13,Cortes e fachadas,1,Não,45,3
+ALV-2026-0144,2026-10-29,Balcão,Comercial,260,11,RG/CPF; Planta de situação; Memorial descritivo,2,Não,54,2
+ALV-2026-0145,2026-10-25,Digital,Reforma,96,11,Licença ambiental prévia; Certidão negativa; Memorial descritivo,1,Não,49,2
+ALV-2026-0146,2026-10-01,Digital,Residencial unifamiliar,47,14,,0,Não,42,1
+ALV-2026-0147,2026-10-16,Digital,Residencial unifamiliar,486,11,Planta baixa; IPTU quitado; Procuração,1,Não,52,2
+ALV-2026-0148,2026-10-01,Digital,Residencial unifamiliar,372,12,Certidão negativa; ART/RRT,1,Não,48,2
+ALV-2026-0149,2026-10-06,Digital,Residencial unifamiliar,289,14,,0,Não,44,2
+ALV-2026-0150,2026-10-14,Digital,Comercial,837,14,,0,Não,40,2
+ALV-2026-0151,2026-10-06,Balcão,Comercial,784,14,,0,Não,46,3
+ALV-2026-0152,2026-10-31,Digital,Reforma,196,14,,0,Sim,62,3
+ALV-2026-0153,2026-10-25,Digital,Reforma,698,11,Memorial descritivo; Comprovante de taxa; Certidão negativa,3,Não,56,3
+ALV-2026-0154,2026-10-21,Digital,Comercial,645,12,Matrícula do imóvel; Memorial descritivo,3,Sim,82,3
+ALV-2026-0155,2026-10-02,Digital,Residencial unifamiliar,669,13,Requerimento,1,Não,49,3
+ALV-2026-0156,2026-10-20,Digital,Ampliação,869,14,,0,Não,45,0
+ALV-2026-0157,2026-10-19,Digital,Residencial unifamiliar,556,13,Requerimento,1,Não,55,1
+ALV-2026-0158,2026-10-21,Balcão,Ampliação,458,12,IPTU quitado; Comprovante de taxa,1,Não,42,3
+ALV-2026-0159,2026-10-25,Digital,Residencial unifamiliar,611,14,,0,Não,41,1
+ALV-2026-0160,2026-10-22,Digital,Comercial,711,11,Comprovante de taxa; Matrícula do imóvel; Cortes e fachadas,3,Sim,80,2
+ALV-2026-0161,2026-10-23,Digital,Residencial multifamiliar,726,13,Planta de situação,2,Não,57,2
+ALV-2026-0162,2026-10-23,Digital,Ampliação,560,14,,0,Não,33,1
+ALV-2026-0163,2026-10-12,Balcão,Comercial,847,12,Procuração; Memorial descritivo,3,Sim,90,3
+ALV-2026-0164,2026-10-04,Digital,Reforma,174,14,,0,Não,33,1
+ALV-2026-0165,2026-10-20,Digital,Residencial multifamiliar,494,11,Procuração; Matrícula do imóvel; Laudo de sondagem,2,Não,52,3
+ALV-2026-0166,2026-10-20,Digital,Ampliação,895,14,,0,Não,37,1
+ALV-2026-0167,2026-10-07,Digital,Ampliação,554,14,,0,Não,37,2
+ALV-2026-0168,2026-10-17,Digital,Residencial unifamiliar,768,11,Matrícula do imóvel; Planta de situação; Requerimento,1,Não,56,1
+ALV-2026-0169,2026-10-28,Digital,Residencial unifamiliar,267,13,Planta de situação,1,Não,40,1
+ALV-2026-0170,2026-10-27,Digital,Comercial,269,13,ART/RRT,1,Não,53,5
+ALV-2026-0171,2026-10-01,Digital,Residencial multifamiliar,817,12,Procuração; Matrícula do imóvel,2,Sim,75,4
+ALV-2026-0172,2026-10-23,Digital,Residencial multifamiliar,601,14,,0,Não,46,2
+ALV-2026-0173,2026-10-31,Digital,Residencial unifamiliar,284,14,,0,Sim,59,3
+ALV-2026-0174,2026-10-14,Digital,Reforma,56,14,,0,Sim,64,2
+ALV-2026-0175,2026-10-21,Digital,Residencial unifamiliar,576,12,Requerimento; Certidão negativa,1,Não,48,2
+ALV-2026-0176,2026-10-12,Balcão,Ampliação,521,14,,0,Não,50,2
+ALV-2026-0177,2026-10-02,Digital,Comercial,286,14,,0,Não,53,2
+ALV-2026-0178,2026-10-24,Digital,Ampliação,752,12,Matrícula do imóvel; Requerimento,2,Não,55,3
+ALV-2026-0179,2026-10-16,Digital,Comercial,246,14,,0,Sim,61,1
+ALV-2026-0180,2026-10-02,Digital,Reforma,524,14,,0,Não,40,2
+ALV-2026-0181,2026-10-09,Balcão,Comercial,319,14,,0,Não,43,1
+ALV-2026-0182,2026-10-04,Digital,Comercial,231,14,,0,Não,28,2
+ALV-2026-0183,2026-10-16,Digital,Residencial multifamiliar,598,12,Procuração; RG/CPF,2,Não,67,3
+ALV-2026-0184,2026-10-10,Digital,Ampliação,83,12,Memorial descritivo; Certidão negativa,2,Não,63,3
+ALV-2026-0185,2026-10-24,Digital,Comercial,565,12,Licença ambiental prévia; Procuração,3,Não,77,3
+ALV-2026-0186,2026-10-26,Digital,Comercial,410,11,Licença ambiental prévia; Procuração; Memorial descritivo,1,Sim,79,4
+ALV-2026-0187,2026-10-13,Digital,Comercial,447,12,Cortes e fachadas; Comprovante de taxa,1,Não,54,2
+ALV-2026-0188,2026-10-11,Digital,Comercial,760,11,Matrícula do imóvel; Memorial descritivo; IPTU quitado,1,Não,47,2
+ALV-2026-0189,2026-10-15,Digital,Residencial multifamiliar,115,14,,0,Não,46,2
+ALV-2026-0190,2026-10-15,Balcão,Comercial,723,14,,0,Não,48,0
+ALV-2026-0191,2026-10-12,Digital,Residencial multifamiliar,852,14,,0,Não,41,2
+ALV-2026-0192,2026-10-12,Digital,Comercial,518,13,Planta baixa,1,Não,59,2
+ALV-2026-0193,2026-10-26,Digital,Ampliação,827,13,Planta de situação,3,Não,68,2
+ALV-2026-0194,2026-10-14,Digital,Reforma,695,11,RG/CPF; Memorial descritivo; Procuração,3,Não,62,4
+ALV-2026-0195,2026-10-19,Balcão,Residencial unifamiliar,570,14,,0,Não,44,2
+ALV-2026-0196,2026-10-05,Digital,Residencial unifamiliar,296,13,Cortes e fachadas,3,Não,64,2
+ALV-2026-0197,2026-10-07,Digital,Reforma,696,14,,0,Sim,58,3
+ALV-2026-0198,2026-10-06,Digital,Comercial,617,14,,0,Sim,51,1
+ALV-2026-0199,2026-10-02,Digital,Residencial unifamiliar,549,11,Procuração; Certidão negativa; Planta de situação,1,Não,52,1
+ALV-2026-0200,2026-10-29,Digital,Residencial unifamiliar,201,12,Planta baixa; Procuração,3,Não,64,3
+ALV-2026-0201,2026-10-15,Digital,Comercial,791,14,,0,Não,49,3
+ALV-2026-0202,2026-10-28,Digital,Residencial multifamiliar,517,14,,0,Não,39,1
+ALV-2026-0203,2026-10-04,Digital,Comercial,631,12,ART/RRT; Certidão negativa,1,Não,64,2
+ALV-2026-0204,2026-10-24,Digital,Comercial,549,14,,0,Não,35,1
+ALV-2026-0205,2026-10-01,Balcão,Residencial unifamiliar,91,14,,0,Não,42,3
+ALV-2026-0206,2026-10-10,Digital,Residencial unifamiliar,481,14,,0,Não,35,2
+ALV-2026-0207,2026-10-05,Digital,Reforma,615,14,,0,Não,38,2
+ALV-2026-0208,2026-10-07,Digital,Residencial unifamiliar,171,12,Procuração; IPTU quitado,1,Não,60,2
+ALV-2026-0209,2026-10-04,Digital,Residencial multifamiliar,656,14,,0,Não,51,1
+ALV-2026-0210,2026-10-17,Digital,Residencial multifamiliar,375,11,Cortes e fachadas; Procuração; Memorial descritivo,1,Não,59,4
+ALV-2026-0211,2026-10-30,Digital,Reforma,346,11,Comprovante de taxa; Planta de situação; Certidão negativa,3,Não,72,2
+ALV-2026-0212,2026-10-16,Digital,Residencial unifamiliar,651,12,Certidão negativa; Planta de situação,2,Não,59,1
+ALV-2026-0213,2026-10-16,Digital,Residencial unifamiliar,637,14,,0,Não,38,1
+ALV-2026-0214,2026-10-16,Balcão,Residencial multifamiliar,72,14,,0,Não,44,1
+ALV-2026-0215,2026-10-19,Digital,Reforma,522,12,ART/RRT; Matrícula do imóvel,1,Não,53,3
+ALV-2026-0216,2026-10-28,Digital,Ampliação,578,14,,0,Não,34,1
+ALV-2026-0217,2026-10-13,Digital,Comercial,664,12,IPTU quitado; Cortes e fachadas,3,Não,75,2
+ALV-2026-0218,2026-10-16,Balcão,Ampliação,364,13,Planta de situação,2,Não,57,1
+ALV-2026-0219,2026-10-16,Digital,Reforma,428,14,,0,Não,42,2
+ALV-2026-0220,2026-10-29,Digital,Comercial,771,14,,0,Não,44,1
+ALV-2026-0221,2026-10-03,Digital,Reforma,317,14,,0,Não,38,2
+ALV-2026-0222,2026-10-30,Digital,Residencial multifamiliar,93,11,Certidão negativa; Planta baixa; Procuração,1,Sim,73,2
+ALV-2026-0223,2026-10-04,Digital,Reforma,201,14,,0,Sim,60,2
+ALV-2026-0224,2026-10-14,Digital,Comercial,368,14,,0,Não,36,0
+ALV-2026-0225,2026-10-10,Digital,Residencial unifamiliar,219,14,,0,Sim,53,2
+ALV-2026-0226,2026-10-14,Digital,Comercial,78,12,Procuração; Memorial descritivo,3,Sim,87,2
+ALV-2026-0227,2026-10-01,Digital,Reforma,576,14,,0,Não,39,2
+ALV-2026-0228,2026-10-16,Digital,Comercial,775,12,Planta baixa; Procuração,1,Sim,72,4
+ALV-2026-0229,2026-10-06,Balcão,Ampliação,567,11,Procuração; Planta baixa; Matrícula do imóvel,1,Não,47,1
+ALV-2026-0230,2026-10-11,Balcão,Residencial multifamiliar,46,14,,0,Sim,63,3
+ALV-2026-0231,2026-10-09,Digital,Reforma,51,14,,0,Não,38,2
+ALV-2026-0232,2026-10-09,Digital,Ampliação,742,14,,0,Sim,64,3
+ALV-2026-0233,2026-10-17,Digital,Comercial,416,14,,0,Não,39,0
+ALV-2026-0234,2026-10-20,Digital,Comercial,465,14,,0,Não,25,2
+ALV-2026-0235,2026-10-23,Digital,Residencial multifamiliar,736,14,,0,Não,40,1
+ALV-2026-0236,2026-10-25,Digital,Reforma,154,14,,0,Não,36,1
+ALV-2026-0237,2026-10-02,Digital,Reforma,492,14,,0,Sim,56,2
+ALV-2026-0238,2026-10-04,Digital,Residencial unifamiliar,504,14,,0,Não,47,1
+ALV-2026-0239,2026-10-05,Digital,Residencial unifamiliar,445,14,,0,Sim,49,2
+ALV-2026-0240,2026-10-09,Digital,Residencial unifamiliar,594,14,,0,Não,47,2
+ALV-2026-0241,2026-10-02,Digital,Ampliação,423,13,Planta de situação,3,Não,70,1
+ALV-2026-0242,2026-10-29,Digital,Reforma,176,14,,0,Não,36,2
+ALV-2026-0243,2026-10-21,Digital,Residencial unifamiliar,345,12,IPTU quitado; Matrícula do imóvel,3,Não,69,3
+ALV-2026-0244,2026-10-15,Digital,Comercial,198,14,,0,Não,44,1
+ALV-2026-0245,2026-10-09,Balcão,Reforma,824,14,,0,Não,51,2
+ALV-2026-0246,2026-10-30,Digital,Residencial unifamiliar,290,13,Certidão negativa,1,Sim,61,2
+ALV-2026-0247,2026-10-24,Balcão,Residencial multifamiliar,555,14,,0,Não,42,0
+ALV-2026-0248,2026-10-10,Digital,Comercial,282,14,,0,Não,33,1
+ALV-2026-0249,2026-10-10,Digital,Reforma,645,14,,0,Não,38,2
+ALV-2026-0250,2026-10-29,Digital,Comercial,753,11,Memorial descritivo; Requerimento; Cortes e fachadas,2,Não,55,1
+ALV-2026-0251,2026-10-14,Digital,Residencial unifamiliar,615,11,Memorial descritivo; Planta baixa; Procuração,1,Não,48,0
+ALV-2026-0252,2026-10-14,Digital,Residencial unifamiliar,500,14,,0,Sim,60,3
+ALV-2026-0253,2026-10-28,Digital,Reforma,657,14,,0,Não,48,2
+ALV-2026-0254,2026-10-02,Digital,Residencial unifamiliar,256,11,Licença ambiental prévia; IPTU quitado; Planta baixa,2,Não,64,2
+ALV-2026-0255,2026-10-30,Balcão,Reforma,760,14,,0,Não,42,0
+ALV-2026-0256,2026-10-07,Digital,Reforma,549,12,ART/RRT; Memorial descritivo,1,Não,48,2
+ALV-2026-0257,2026-10-15,Balcão,Comercial,360,14,,0,Não,49,0
+ALV-2026-0258,2026-10-14,Balcão,Reforma,633,14,,0,Não,50,2
+ALV-2026-0259,2026-10-24,Digital,Comercial,821,12,Certidão negativa; Planta baixa,1,Não,46,1
+ALV-2026-0260,2026-10-27,Digital,Comercial,213,14,,0,Não,33,2
+ALV-2026-0261,2026-10-05,Digital,Residencial unifamiliar,576,14,,0,Não,34,1
+ALV-2026-0262,2026-10-02,Digital,Residencial unifamiliar,764,13,Procuração,2,Sim,84,4
+ALV-2026-0263,2026-10-05,Balcão,Reforma,534,14,,0,Não,35,1
+ALV-2026-0264,2026-10-22,Digital,Residencial unifamiliar,554,13,Requerimento,2,Não,57,4
+ALV-2026-0265,2026-10-27,Digital,Reforma,192,14,,0,Não,48,3
+ALV-2026-0266,2026-10-08,Balcão,Comercial,455,14,,0,Não,41,2
+ALV-2026-0267,2026-10-15,Digital,Residencial unifamiliar,135,14,,0,Sim,55,1
+ALV-2026-0268,2026-10-13,Digital,Ampliação,484,14,,0,Sim,64,2
+ALV-2026-0269,2026-10-21,Digital,Residencial unifamiliar,275,14,,0,Não,48,2
+ALV-2026-0270,2026-10-07,Digital,Comercial,596,14,,0,Não,40,3
+ALV-2026-0271,2026-10-19,Digital,Ampliação,118,13,Planta baixa,3,Não,69,1
+ALV-2026-0272,2026-10-10,Balcão,Residencial unifamiliar,552,12,Licença ambiental prévia; IPTU quitado,2,Não,60,2
+ALV-2026-0273,2026-10-24,Digital,Comercial,70,13,Cortes e fachadas,1,Não,45,1
+ALV-2026-0274,2026-10-21,Digital,Ampliação,230,14,,0,Não,33,3
+ALV-2026-0275,2026-10-22,Digital,Residencial unifamiliar,124,14,,0,Não,41,2
+ALV-2026-0276,2026-10-09,Balcão,Residencial unifamiliar,133,14,,0,Não,42,1
+ALV-2026-0277,2026-10-01,Digital,Ampliação,499,14,,0,Não,44,2
+ALV-2026-0278,2026-10-18,Digital,Reforma,843,14,,0,Sim,58,3
+ALV-2026-0279,2026-10-11,Digital,Reforma,573,13,Laudo de sondagem,1,Não,65,1
+ALV-2026-0280,2026-10-06,Digital,Ampliação,841,12,Memorial descritivo; Matrícula do imóvel,1,Sim,63,3
+ALV-2026-0281,2026-10-03,Digital,Ampliação,149,14,,0,Não,34,1
+ALV-2026-0282,2026-10-05,Digital,Comercial,490,14,,0,Não,34,0
+ALV-2026-0283,2026-10-11,Digital,Reforma,751,14,,0,Não,38,1
+ALV-2026-0284,2026-10-07,Digital,Residencial multifamiliar,373,12,Planta de situação; Laudo de sondagem,1,Não,43,2
+ALV-2026-0285,2026-10-13,Digital,Reforma,224,14,,0,Não,46,2
+ALV-2026-0286,2026-10-22,Digital,Ampliação,729,11,Planta baixa; Memorial descritivo; Planta de situação,2,Não,71,3
+ALV-2026-0287,2026-10-16,Balcão,Reforma,530,13,Laudo de sondagem,1,Não,46,2
+ALV-2026-0288,2026-10-19,Digital,Comercial,758,14,,0,Não,39,1
+ALV-2026-0289,2026-10-29,Digital,Comercial,210,14,,0,Não,46,2
+ALV-2026-0290,2026-10-21,Digital,Comercial,855,14,,0,Não,33,0
+ALV-2026-0291,2026-10-14,Balcão,Ampliação,830,11,IPTU quitado; Comprovante de taxa; Certidão negativa,1,Não,52,3
+ALV-2026-0292,2026-10-22,Digital,Ampliação,127,14,,0,Não,45,2
+ALV-2026-0293,2026-10-04,Digital,Reforma,534,14,,0,Não,36,3
+ALV-2026-0294,2026-10-12,Digital,Residencial unifamiliar,63,14,,0,Não,40,2
+ALV-2026-0295,2026-10-28,Digital,Ampliação,277,11,Planta baixa; IPTU quitado; Matrícula do imóvel,2,Não,57,3
+ALV-2026-0296,2026-10-26,Digital,Ampliação,438,12,ART/RRT; Requerimento,2,Não,65,2
+ALV-2026-0297,2026-10-01,Digital,Comercial,241,13,Certidão negativa,2,Sim,81,3
+ALV-2026-0298,2026-10-15,Balcão,Ampliação,665,14,,0,Não,47,2
+ALV-2026-0299,2026-10-13,Digital,Residencial multifamiliar,360,11,Matrícula do imóvel; Licença ambiental prévia; Laudo de sondagem,2,Não,67,2
+ALV-2026-0300,2026-10-04,Digital,Ampliação,230,13,IPTU quitado,1,Não,45,1
+ALV-2026-0301,2026-10-16,Digital,Ampliação,335,14,,0,Não,50,2
+ALV-2026-0302,2026-10-05,Balcão,Ampliação,179,14,,0,Não,52,1
+ALV-2026-0303,2026-10-07,Digital,Ampliação,767,14,,0,Não,33,1
+ALV-2026-0304,2026-10-27,Digital,Ampliação,619,13,Planta de situação,2,Sim,79,4
+ALV-2026-0305,2026-10-24,Digital,Reforma,883,14,,0,Não,38,1
+ALV-2026-0306,2026-10-12,Digital,Ampliação,144,14,,0,Não,38,2
+ALV-2026-0307,2026-10-24,Digital,Comercial,876,14,,0,Não,49,2
+ALV-2026-0308,2026-10-03,Digital,Reforma,745,14,,0,Não,43,3
+ALV-2026-0309,2026-10-12,Digital,Residencial multifamiliar,864,14,,0,Não,34,0
+ALV-2026-0310,2026-10-02,Digital,Comercial,336,14,,0,Não,50,4
+ALV-2026-0311,2026-10-19,Digital,Ampliação,100,14,,0,Não,41,1
+ALV-2026-0312,2026-10-09,Digital,Ampliação,541,13,Matrícula do imóvel,3,Não,74,2
+ALV-2026-0313,2026-10-05,Digital,Comercial,751,12,RG/CPF; Licença ambiental prévia,1,Não,52,1
+ALV-2026-0314,2026-10-30,Digital,Residencial unifamiliar,788,14,,0,Não,31,0
+ALV-2026-0315,2026-10-15,Digital,Ampliação,884,14,,0,Não,44,1
+ALV-2026-0316,2026-10-07,Digital,Residencial unifamiliar,87,11,Certidão negativa; Matrícula do imóvel; Comprovante de taxa,1,Não,54,0
+ALV-2026-0317,2026-10-04,Digital,Ampliação,40,14,,0,Sim,63,2
+ALV-2026-0318,2026-10-31,Digital,Comercial,135,14,,0,Não,46,1
+ALV-2026-0319,2026-10-21,Digital,Ampliação,711,11,Matrícula do imóvel; Requerimento; ART/RRT,2,Não,58,1
+ALV-2026-0320,2026-10-03,Digital,Comercial,876,13,Certidão negativa,1,Sim,69,3
+ALV-2026-0321,2026-10-04,Digital,Residencial unifamiliar,145,14,,0,Sim,65,3
+ALV-2026-0322,2026-10-11,Digital,Residencial unifamiliar,664,13,Licença ambiental prévia,1,Não,56,3
+ALV-2026-0323,2026-10-21,Balcão,Residencial unifamiliar,183,11,Matrícula do imóvel; ART/RRT; Certidão negativa,1,Não,53,2
+ALV-2026-0324,2026-10-25,Balcão,Residencial multifamiliar,323,14,,0,Não,32,2
+ALV-2026-0325,2026-10-21,Balcão,Residencial unifamiliar,714,14,,0,Não,34,0
+ALV-2026-0326,2026-10-29,Digital,Residencial unifamiliar,842,14,,0,Não,42,1
+ALV-2026-0327,2026-10-29,Digital,Residencial unifamiliar,409,13,Memorial descritivo,1,Não,62,3
+ALV-2026-0328,2026-10-30,Digital,Residencial multifamiliar,821,14,,0,Não,35,2
+ALV-2026-0329,2026-10-16,Digital,Residencial unifamiliar,101,14,,0,Sim,64,3
+ALV-2026-0330,2026-10-31,Digital,Ampliação,124,14,,0,Não,36,1
+ALV-2026-0331,2026-10-21,Digital,Residencial multifamiliar,867,14,,0,Não,39,2
+ALV-2026-0332,2026-10-05,Digital,Residencial unifamiliar,357,14,,0,Não,47,1
+ALV-2026-0333,2026-10-23,Digital,Residencial unifamiliar,504,14,,0,Sim,60,4
+ALV-2026-0334,2026-10-20,Digital,Comercial,575,11,Matrícula do imóvel; RG/CPF; Requerimento,2,Não,59,2
+ALV-2026-0335,2026-10-17,Digital,Comercial,790,14,,0,Sim,67,4
+ALV-2026-0336,2026-10-29,Balcão,Comercial,769,14,,0,Não,35,2
+ALV-2026-0337,2026-10-19,Digital,Residencial multifamiliar,416,14,,0,Não,53,3
+ALV-2026-0338,2026-10-06,Digital,Residencial multifamiliar,87,11,RG/CPF; Planta baixa; Laudo de sondagem,2,Não,72,3
+ALV-2026-0339,2026-10-16,Digital,Ampliação,269,14,,0,Sim,62,2
+ALV-2026-0340,2026-10-11,Digital,Residencial unifamiliar,554,14,,0,Não,46,1
+ALV-2026-0341,2026-10-22,Digital,Comercial,375,13,ART/RRT,2,Sim,73,3
+ALV-2026-0342,2026-10-03,Digital,Ampliação,831,11,Procuração; Planta de situação; Laudo de sondagem,1,Não,43,2
+ALV-2026-0343,2026-10-25,Balcão,Ampliação,64,14,,0,Não,42,2
+ALV-2026-0344,2026-10-08,Digital,Ampliação,795,14,,0,Não,47,2
+ALV-2026-0345,2026-10-24,Digital,Residencial unifamiliar,277,12,Memorial descritivo; Requerimento,3,Não,72,3
+ALV-2026-0346,2026-10-29,Digital,Reforma,137,14,,0,Não,32,2
+ALV-2026-0347,2026-10-17,Balcão,Residencial multifamiliar,282,14,,0,Sim,54,2
+ALV-2026-0348,2026-10-10,Digital,Residencial multifamiliar,179,11,Comprovante de taxa; Laudo de sondagem; Cortes e fachadas,2,Não,60,3
+ALV-2026-0349,2026-10-25,Digital,Residencial multifamiliar,502,12,Memorial descritivo; Cortes e fachadas,1,Não,36,1
+ALV-2026-0350,2026-10-10,Digital,Reforma,81,14,,0,Sim,62,2
+ALV-2026-0351,2026-10-07,Digital,Residencial multifamiliar,71,13,Cortes e fachadas,1,Não,56,2
+ALV-2026-0352,2026-10-31,Digital,Residencial multifamiliar,164,14,,0,Não,42,3
+ALV-2026-0353,2026-10-01,Balcão,Residencial unifamiliar,636,14,,0,Sim,62,3
+ALV-2026-0354,2026-10-19,Digital,Ampliação,868,14,,0,Sim,72,3
+ALV-2026-0355,2026-10-05,Balcão,Residencial unifamiliar,212,14,,0,Não,52,3
+ALV-2026-0356,2026-10-30,Digital,Residencial multifamiliar,402,14,,0,Não,51,2
+ALV-2026-0357,2026-10-07,Digital,Ampliação,461,13,Requerimento,1,Não,45,1
+ALV-2026-0358,2026-10-29,Digital,Reforma,853,13,ART/RRT,1,Sim,74,2
+ALV-2026-0359,2026-10-01,Digital,Reforma,554,14,,0,Não,35,1
+ALV-2026-0360,2026-10-11,Digital,Ampliação,582,13,Requerimento,1,Não,51,2
+ALV-2026-0361,2026-10-12,Digital,Comercial,586,14,,0,Não,49,3
+ALV-2026-0362,2026-10-27,Digital,Ampliação,403,14,,0,Não,49,2
+ALV-2026-0363,2026-10-30,Digital,Comercial,645,14,,0,Sim,51,1
+ALV-2026-0364,2026-10-01,Digital,Ampliação,595,13,Certidão negativa,2,Não,66,1
+ALV-2026-0365,2026-10-10,Balcão,Residencial multifamiliar,388,11,Planta baixa; Requerimento; IPTU quitado,1,Não,47,3
+ALV-2026-0366,2026-10-23,Balcão,Residencial multifamiliar,832,14,,0,Não,45,2
+ALV-2026-0367,2026-10-04,Digital,Ampliação,640,14,,0,Não,32,3
+ALV-2026-0368,2026-10-04,Digital,Reforma,750,11,ART/RRT; Procuração; Licença ambiental prévia,3,Não,67,2
+ALV-2026-0369,2026-10-29,Digital,Comercial,791,14,,0,Sim,57,2
+ALV-2026-0370,2026-10-23,Digital,Reforma,266,11,Certidão negativa; ART/RRT; Comprovante de taxa,1,Sim,58,1
+ALV-2026-0371,2026-10-21,Digital,Comercial,211,14,,0,Sim,60,2
+ALV-2026-0372,2026-10-21,Digital,Comercial,302,11,Laudo de sondagem; Cortes e fachadas; Memorial descritivo,2,Sim,80,4
+ALV-2026-0373,2026-10-26,Balcão,Residencial unifamiliar,888,11,ART/RRT; Matrícula do imóvel; Comprovante de taxa,1,Não,46,2
+ALV-2026-0374,2026-10-16,Digital,Residencial unifamiliar,341,14,,0,Não,43,3
+ALV-2026-0375,2026-10-01,Digital,Residencial unifamiliar,600,14,,0,Sim,63,3
+ALV-2026-0376,2026-10-31,Digital,Ampliação,200,11,Memorial descritivo; Laudo de sondagem; Requerimento,2,Não,55,1
+ALV-2026-0377,2026-10-02,Balcão,Residencial unifamiliar,90,11,IPTU quitado; Laudo de sondagem; Procuração,1,Não,48,1
+ALV-2026-0378,2026-10-13,Digital,Comercial,883,14,,0,Sim,56,3
+ALV-2026-0379,2026-10-22,Digital,Residencial unifamiliar,524,14,,0,Sim,62,3
+ALV-2026-0380,2026-10-28,Balcão,Reforma,436,14,,0,Não,46,1
+ALV-2026-0381,2026-10-06,Digital,Comercial,271,14,,0,Sim,66,3
+ALV-2026-0382,2026-10-27,Digital,Reforma,272,11,RG/CPF; Comprovante de taxa; Licença ambiental prévia,2,Não,45,1
+ALV-2026-0383,2026-10-18,Balcão,Ampliação,626,14,,0,Não,51,2
+ALV-2026-0384,2026-10-29,Digital,Reforma,190,11,Requerimento; IPTU quitado; Certidão negativa,1,Não,54,1
+ALV-2026-0385,2026-10-04,Digital,Residencial multifamiliar,169,14,,0,Não,44,2
+ALV-2026-0386,2026-10-02,Digital,Reforma,304,14,,0,Não,50,2
+ALV-2026-0387,2026-10-11,Digital,Comercial,322,14,,0,Sim,55,3
+ALV-2026-0388,2026-10-17,Digital,Ampliação,155,14,,0,Não,37,1
+ALV-2026-0389,2026-10-14,Balcão,Residencial unifamiliar,616,14,,0,Não,45,2
+ALV-2026-0390,2026-10-25,Balcão,Residencial unifamiliar,216,12,ART/RRT; Planta de situação,1,Não,43,2
+ALV-2026-0391,2026-10-09,Digital,Comercial,747,14,,0,Não,37,2
+ALV-2026-0392,2026-10-08,Balcão,Comercial,358,14,,0,Não,38,2
+ALV-2026-0393,2026-10-09,Digital,Comercial,801,14,,0,Não,46,2
+ALV-2026-0394,2026-10-15,Digital,Ampliação,817,11,Licença ambiental prévia; RG/CPF; Planta baixa,2,Não,65,2
+ALV-2026-0395,2026-10-17,Digital,Reforma,453,14,,0,Não,45,2
+ALV-2026-0396,2026-10-05,Digital,Residencial multifamiliar,897,14,,0,Não,48,3
+ALV-2026-0397,2026-10-02,Digital,Ampliação,557,14,,0,Não,41,1
+ALV-2026-0398,2026-10-13,Digital,Reforma,398,12,Memorial descritivo; Certidão negativa,1,Não,58,2
+ALV-2026-0399,2026-10-12,Balcão,Ampliação,90,14,,0,Não,40,1
+ALV-2026-0400,2026-10-06,Digital,Residencial multifamiliar,315,14,,0,Sim,61,3
+ALV-2026-0401,2026-10-21,Digital,Comercial,662,11,Requerimento; Memorial descritivo; Matrícula do imóvel,2,Não,59,2
+ALV-2026-0402,2026-10-26,Digital,Comercial,510,14,,0,Não,40,3
+ALV-2026-0403,2026-10-09,Digital,Comercial,614,11,ART/RRT; Certidão negativa; RG/CPF,1,Sim,85,3
+ALV-2026-0404,2026-10-21,Digital,Comercial,711,12,RG/CPF; Cortes e fachadas,2,Não,52,1
+ALV-2026-0405,2026-10-23,Digital,Residencial unifamiliar,864,14,,0,Sim,56,2
+ALV-2026-0406,2026-10-28,Digital,Ampliação,342,14,,0,Não,38,0
+ALV-2026-0407,2026-10-09,Digital,Residencial multifamiliar,391,14,,0,Não,25,0
+ALV-2026-0408,2026-10-24,Digital,Comercial,559,14,,0,Não,28,1
+ALV-2026-0409,2026-10-10,Digital,Residencial multifamiliar,798,14,,0,Não,43,2
+ALV-2026-0410,2026-10-09,Digital,Residencial unifamiliar,267,14,,0,Não,54,2
+ALV-2026-0411,2026-10-12,Digital,Reforma,341,14,,0,Não,46,1
+ALV-2026-0412,2026-10-15,Digital,Residencial unifamiliar,523,14,,0,Não,30,0
+ALV-2026-0413,2026-10-29,Balcão,Comercial,459,11,Planta de situação; ART/RRT; Requerimento,2,Não,71,5
+ALV-2026-0414,2026-10-19,Digital,Residencial unifamiliar,539,14,,0,Sim,62,2
+ALV-2026-0415,2026-10-11,Digital,Residencial multifamiliar,541,13,Memorial descritivo,2,Não,60,2
+ALV-2026-0416,2026-10-26,Digital,Residencial multifamiliar,788,11,ART/RRT; Comprovante de taxa; Procuração,2,Não,59,2
+ALV-2026-0417,2026-10-12,Digital,Residencial unifamiliar,681,14,,0,Não,41,2
+ALV-2026-0418,2026-10-24,Digital,Reforma,353,14,,0,Não,46,2
+ALV-2026-0419,2026-10-06,Balcão,Residencial multifamiliar,390,12,Laudo de sondagem; IPTU quitado,3,Não,62,4
+ALV-2026-0420,2026-10-29,Digital,Residencial unifamiliar,273,14,,0,Sim,69,2
+ALV-2026-0421,2026-10-08,Digital,Comercial,829,11,IPTU quitado; Matrícula do imóvel; RG/CPF,2,Não,59,2
+ALV-2026-0422,2026-10-18,Digital,Residencial unifamiliar,746,14,,0,Sim,69,4
+ALV-2026-0423,2026-10-04,Digital,Residencial unifamiliar,348,14,,0,Não,39,2
+ALV-2026-0424,2026-10-14,Digital,Residencial unifamiliar,563,14,,0,Não,39,1
+ALV-2026-0425,2026-10-24,Digital,Residencial multifamiliar,406,12,Planta baixa; Certidão negativa,2,Sim,77,4
+ALV-2026-0426,2026-10-23,Digital,Residencial unifamiliar,153,13,Laudo de sondagem,1,Não,51,2
+ALV-2026-0427,2026-10-27,Digital,Residencial unifamiliar,302,14,,0,Não,42,1
+ALV-2026-0428,2026-10-21,Digital,Residencial multifamiliar,80,14,,0,Não,39,2
+ALV-2026-0429,2026-10-28,Digital,Residencial unifamiliar,49,14,,0,Não,42,1
+ALV-2026-0430,2026-10-28,Balcão,Comercial,790,14,,0,Não,54,1
+ALV-2026-0431,2026-10-03,Digital,Ampliação,704,12,Memorial descritivo; Planta de situação,1,Não,48,1
+ALV-2026-0432,2026-10-29,Digital,Reforma,734,13,Comprovante de taxa,2,Sim,71,3
+ALV-2026-0433,2026-10-15,Balcão,Residencial multifamiliar,534,13,Comprovante de taxa,1,Não,60,0
+ALV-2026-0434,2026-10-30,Digital,Residencial unifamiliar,761,14,,0,Não,50,2
+ALV-2026-0435,2026-10-28,Digital,Comercial,571,14,,0,Não,27,0
+ALV-2026-0436,2026-10-17,Digital,Ampliação,192,14,,0,Não,41,1
+ALV-2026-0437,2026-10-27,Digital,Reforma,520,14,,0,Não,56,2
+ALV-2026-0438,2026-10-28,Digital,Ampliação,452,12,Planta baixa; Cortes e fachadas,2,Não,64,3
+ALV-2026-0439,2026-10-27,Digital,Ampliação,363,14,,0,Não,31,2
+ALV-2026-0440,2026-10-04,Digital,Reforma,40,14,,0,Sim,59,2
+ALV-2026-0441,2026-10-27,Balcão,Residencial multifamiliar,710,14,,0,Não,40,2
+ALV-2026-0442,2026-10-22,Digital,Ampliação,773,13,Comprovante de taxa,2,Não,52,2
+ALV-2026-0443,2026-10-22,Digital,Comercial,889,14,,0,Sim,60,2
+ALV-2026-0444,2026-10-21,Digital,Ampliação,149,11,RG/CPF; Requerimento; Matrícula do imóvel,1,Não,55,1
+ALV-2026-0445,2026-10-09,Digital,Ampliação,87,12,Planta baixa; Memorial descritivo,3,Não,71,3
+ALV-2026-0446,2026-10-30,Digital,Reforma,556,14,,0,Sim,65,2
+ALV-2026-0447,2026-10-05,Digital,Reforma,217,11,ART/RRT; Certidão negativa; Memorial descritivo,2,Não,63,1
+ALV-2026-0448,2026-10-24,Digital,Residencial multifamiliar,320,11,Cortes e fachadas; IPTU quitado; ART/RRT,2,Não,53,1
+ALV-2026-0449,2026-10-13,Digital,Reforma,346,14,,0,Não,46,2
+ALV-2026-0450,2026-10-27,Digital,Residencial multifamiliar,254,14,,0,Não,50,1
