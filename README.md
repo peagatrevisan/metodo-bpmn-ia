@@ -41,11 +41,17 @@ flowchart TB
   P3 --> ESC["Escolher a opção<br/>pelo critério"]
   P3B --> TB
   ESC --> TB["TO-BE: REGRA, IA ou PESSOA<br/>(G8: erro caro → pessoa)<br/>(G9: canal equivalente)"]
-  TB --> P4["Prompt 4: IA da solução + testes"]
+  TB --> G15{"G15: a solução<br/>é um agente?"}
+  G15 -->|Sim| P6["Prompt 6: agente de IA<br/>(fontes, limites, passagem para pessoa)"]
+  G15 -->|Não| P4["Prompt 4: IA da solução + testes"]
+  P6 --> P4
   P4 --> G11{"G11: zero erro crítico?"}
   G11 -->|Não| AJ["Ajustar critérios/exemplos;<br/>na dúvida, pessoa"]
   AJ --> P4
-  G11 -->|Sim| P5["Prompt 5: antes × depois,<br/>painel e pitch"]
+  G11 -->|Sim| G16{"G16: pede avaliar a IA<br/>ou alucinação?"}
+  G16 -->|Sim| P7["Prompt 7: avaliação<br/>e alucinação"]
+  G16 -->|Não| P5["Prompt 5: antes × depois,<br/>painel e pitch"]
+  P7 --> P5
   P5 --> G13{"G13: atingiu a meta?"}
   G13 -->|Sim| F(["Pitch"])
   G13 -->|Não| NX["Mostrar quanto falta<br/>+ próximo passo"]
@@ -55,9 +61,9 @@ flowchart TB
   classDef gw fill:#FFF3D6,stroke:#B7791F,color:#000;
   classDef decisao fill:#E3F1E3,stroke:#2E7D32,stroke-width:2px,color:#000;
   classDef prompt fill:#E3ECFA,stroke:#1F4E9A,color:#000;
-  class G1,G2,G3,G4,G5,G6,G7,G11,G13 gw;
+  class G1,G2,G3,G4,G5,G6,G7,G11,G13,G15,G16 gw;
   class D4,D5,ESC decisao;
-  class M,P0A,P0B,P1,P2,P3,P4,P5 prompt;
+  class M,P0A,P0B,P1,P2,P3,P4,P5,P6,P7 prompt;
 ```
 
 [Abrir o fluxo em PDF](fluxo/fluxo-metodo.pdf) · [Fonte em Mermaid](fluxo/fluxo-metodo.mmd) · [Todos os gateways explicados](docs/gateways.md)
@@ -65,8 +71,9 @@ flowchart TB
 ## Como usar em 5 minutos
 
 1. **Rode o [meta-prompt](prompts/00-meta-prompt.md)** com o enunciado. Ele faz a leitura do desafio (resumo, insights e perguntas do Ishikawa) e gera os prompts dos passos já preenchidos.
-2. **Revise os prompts gerados** (30 segundos cada). Se algo vier confuso, use os prompts fixos abaixo.
-3. **Siga os passos,** registrando cada decisão e premissa.
+2. **Veja o tipo de desafio** (processo, dados, agente de IA, avaliação de IA): o [mapa de tipos](docs/tipos-de-desafio.md) diz o que muda em cada passo.
+3. **Revise os prompts gerados** (30 segundos cada). Se algo vier confuso, use os prompts fixos abaixo.
+4. **Siga os passos,** registrando cada decisão e premissa.
 
 ## Os prompts
 
@@ -80,23 +87,28 @@ flowchart TB
 | 3 | [Solução e TO-BE](prompts/03-solucao-to-be.md) | Opções por gargalo; TO-BE em BPMN 2.0 com selo de regra, IA ou pessoa |
 | 4 | [Protótipo e testes](prompts/04-prototipo-e-testes.md) | Instruções da IA da solução + casos de teste |
 | 5 | [Números e pitch](prompts/05-numeros-e-pitch.md) | Antes × depois, painel HTML, roteiro de pitch |
+| 6 | [Agente de IA](prompts/06-agente-de-ia.md) | Se o desafio pedir um agente: fontes, limites, passagem para pessoa, instruções, e [como testar o agente em duas conversas](prompts/06-agente-de-ia.md#como-usar-duas-conversas-separadas) |
+| 7 | [Avaliação e alucinação](prompts/07-avaliacao-e-alucinacao.md) | Se o desafio pedir garantias: conjunto de teste, métricas, critérios de liberação |
 
 Todos os prompts seguem a mesma estrutura: papel, contexto, tarefa, critérios, formato de saída e restrições (usar só os dados, marcar premissas, não inventar números).
 
 **Prefere escrever com as suas palavras?** Veja [prompt em linguagem natural](docs/prompt-em-linguagem-natural.md): as 6 partes que todo prompt precisa ter e os passos do método escritos de forma natural.
 
-## Exemplo completo
+## Exemplos
 
 [Alvarás de Vale Azul](exemplo-alvaras/): um caso fictício resolvido com o método, com dados sintéticos, BPMN AS-IS e TO-BE e painel antes × depois.
+
+[Agente do Juizado de Serra Alta](exemplo-juizado-rag/): um agente de atendimento em Python puro com RAG (busca em documentos), ferramenta de consulta (o papel do MCP), passagem para pessoa e testes de busca, ferramenta e segurança. Ver também o [guia de RAG e ferramentas](docs/rag-e-ferramentas.md).
 
 ## Estrutura
 
 ```
-prompts/          meta-prompt e prompts dos passos 0 a 5
+prompts/          meta-prompt e prompts dos passos 0 a 7
 ferramentas/      gerador de BPMN 2.0 em HTML/SVG -> PDF
-docs/             gateways e prompts em linguagem natural
+docs/             gateways, tipos de desafio, RAG e ferramentas, prompts em linguagem natural
 fluxo/            fluxo do método (Mermaid + PDF)
 exemplo-alvaras/  caso fictício resolvido de ponta a ponta
+exemplo-juizado-rag/  agente com RAG, ferramenta e testes
 ```
 
 ## Ferramentas

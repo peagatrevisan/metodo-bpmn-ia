@@ -1,0 +1,4 @@
+kpis.json
+__pycache__/
+*.html
+!painel_antes_depois.html
